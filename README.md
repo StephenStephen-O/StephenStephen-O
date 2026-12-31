@@ -1,6 +1,6 @@
 ### Hi, I'm Stephen
 
-I'm an aerospace engineer with a master's in AI, moving into robotics. I'm learning in public, so every project here comes with the full code, an explanation of how it works, and the steps to run it yourself.
+I'm an aerospace engineer with a master's in AI, and I build AI and vision-based robots in simulation. I'm learning in public, so every project here comes with the full code, an explanation of how it works, and the steps to run it yourself.
 
 You don't need a real robot. Everything runs in Webots, a free robot simulator.
 
